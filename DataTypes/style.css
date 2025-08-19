@@ -1,0 +1,101 @@
+*{margin:0;padding:0;box-sizing:border-box;}
+
+body{
+    font-family: Arial,sans-serif;
+    line-height:1.6;
+    background: #f4f4f4;
+    color:#333;
+
+}
+nav{
+    display:flex;
+    justify-content: space-between;
+    align-items: center;
+    background: green;
+    color: #fff;
+    padding: 10px 20px;
+}
+
+nav.logo {font-size: 24px; font-weight: bold;}
+
+ nav ul {
+    list-style: none;
+    display: flex;
+ }
+ 
+ nav ul li  {margin: 0 10px;}
+
+nav ul li a {
+    color: #fff;
+    text-decoration: none;
+    font-weight: bold;
+
+}
+
+
+
+.hero{
+    text-align: center;
+    padding: 50px;
+    background: #e6ffe6;
+
+}
+
+.hero h1 { font-size: 40px; margin-bottom: 10px;}
+
+
+.hero button{
+    padding: 10px 20px;
+    border: none;
+    background: lightgreen;
+
+}
+
+
+.hero button:hover{
+    background: darkgreen;
+    color: white;
+}
+
+
+
+
+#about{
+    padding: 40px;
+    text-align: center;
+}
+#about img {
+    margin-top: 20px;
+    border-radius: 10px;
+}
+#contact {
+    padding: 40px;
+    background: #fff;
+
+}
+#contact form  {
+    display: flex;
+    flex-direction: column;
+    max-width: 400px;
+    margin: auto;
+}
+#contact input,#contact textarea{
+    margin: 10px 0;
+    padding: 10px;
+    border: 1px solid #ccc;
+
+
+}
+#contact button{
+    padding: 10px;
+    border: 10px;
+    background: green;
+    color: white;
+    cursor: pointer;
+}
+footer {
+    text-align: center;
+    padding: 20px;
+    background: #333;
+    color: #fff;
+}
